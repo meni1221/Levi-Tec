@@ -6,6 +6,7 @@ export const projectsPage = {
   },
   liveBadge: "אתר חי",
   liveLink: "לצפייה באתר",
+  repoLink: "למאגר ב-GitHub",
   problemLabel: "הבעיה: ",
   solutionLabel: "הפתרון: ",
   featuresTitle: "יכולות עיקריות",

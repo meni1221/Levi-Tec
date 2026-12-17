@@ -90,9 +90,33 @@ export interface Project {
   features: string[];
   stack: string[];
   liveUrl?: string;
+  repoUrl?: string;
 }
 
 export const projects: Project[] = [
+  {
+    slug: "shlanu",
+    icon: "ti-home-heart",
+    title: "שלנו — ניהול חיי משפחה",
+    category: "אפליקציית Web",
+    summary:
+      "אפליקציה בעברית שמרכזת את כל חיי המשפחה במקום אחד: משימות משותפות, יומן משפחתי, מעקב תינוק, תקציב ורשימת קניות.",
+    problem:
+      "המשימות מתפזרות בוואטסאפ, היומן במקום אחר, ההאכלה האחרונה נשכחת וההוצאות נעלמות באמצע החודש.",
+    solution:
+      "מסך אחד לכל היום עם סיכום בוקר יומי, הקצאת משימות עם התראות, סנכרון דו-כיווני ליומן Google ורישום תינוק בלחיצה אחת — בעברית RTL מהיסוד.",
+    features: [
+      "משימות משותפות עם הקצאה והתראות",
+      "יומן משפחתי עם סנכרון Google Calendar",
+      "מעקב תינוק: האכלה, שינה וחיתולים",
+      "תקציב משפחתי ורשימת קניות משותפת",
+      "הרשאות משפחה, סיכום בוקר והתראות Push",
+      "מותקנת במסך הבית (PWA), חינם",
+    ],
+    stack: ["React", "NestJS", "PostgreSQL", "Cloudflare Workers", "Render"],
+    liveUrl: "https://shlanu.menilevi0533011599.workers.dev",
+    repoUrl: "https://github.com/meni1221/shlanu",
+  },
   {
     slug: "sle-law",
     icon: "ti-scale",

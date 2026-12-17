@@ -33,12 +33,25 @@ export default function Projects() {
                   <h4 style={{ margin: "1rem 0 .4rem" }}>{t.featuresTitle}</h4>
                   <CheckList items={p.features} />
                   <StackList items={p.stack} />
-                  <span className="text-link">
-                    {t.liveLink} <i className="ti ti-arrow-left" aria-hidden="true"></i>
-                  </span>
+                  {p.repoUrl ? (
+                    <div style={{ display: "flex", gap: "1.25rem", flexWrap: "wrap" }}>
+                      {p.liveUrl && (
+                        <a className="text-link" href={p.liveUrl} target="_blank" rel="noreferrer">
+                          {t.liveLink} <i className="ti ti-arrow-left" aria-hidden="true"></i>
+                        </a>
+                      )}
+                      <a className="text-link" href={p.repoUrl} target="_blank" rel="noreferrer">
+                        {t.repoLink} <i className="ti ti-brand-github" aria-hidden="true"></i>
+                      </a>
+                    </div>
+                  ) : (
+                    <span className="text-link">
+                      {t.liveLink} <i className="ti ti-arrow-left" aria-hidden="true"></i>
+                    </span>
+                  )}
                 </>
               );
-              return p.liveUrl ? (
+              return p.liveUrl && !p.repoUrl ? (
                 <LinkCard key={p.slug} href={p.liveUrl} label={`${p.title} — ${t.liveLink}`}>
                   {inner}
                 </LinkCard>
