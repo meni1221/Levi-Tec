@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://levi-tec.co.il/sitemap.xml
+Sitemap: https://levi-tec.menilevi0533011599.workers.dev/sitemap.xml
