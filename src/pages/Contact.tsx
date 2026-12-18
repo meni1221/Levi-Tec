@@ -27,13 +27,13 @@ export default function Contact() {
     if (message.length < 10) return setStatus({ kind: "err", text: m.messageShort });
     if (!privacy) return setStatus({ kind: "err", text: m.privacyRequired });
 
-    const text = buildWaText(name, business, service, message);
+    const text = buildWaText(name, business, service, message, contact);
     const wa = whatsappLink(text);
     if (wa) {
       window.open(wa, "_blank", "noopener");
       setStatus({ kind: "ok", text: m.successWa });
     } else {
-      const mail = `mailto:${siteConfig.email}?subject=${encodeURIComponent(m.mailSubjectPrefix + name)}&body=${encodeURIComponent(text + "\n" + m.contactLinePrefix + contact)}`;
+      const mail = `mailto:${siteConfig.email}?subject=${encodeURIComponent(m.mailSubjectPrefix + name)}&body=${encodeURIComponent(text)}`;
       window.location.href = mail;
       setStatus({ kind: "ok", text: m.successMail });
     }

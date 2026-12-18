@@ -34,7 +34,7 @@ export const contactPage = {
   messages: formMessages,
 };
 
-export function buildWaText(name: string, business: string, service: string, message: string): string {
+export function buildWaText(name: string, business: string, service: string, message: string, contact: string): string {
   const m = formMessages;
-  return `${m.greetingPrefix}${name}${business ? `${m.businessPrefix}${business}` : ""}.\n${m.fieldPrefix}${service}\n${message}\n${m.waSignature}`;
+  return `${m.greetingPrefix}${name}${business ? `${m.businessPrefix}${business}` : ""}.\n${m.fieldPrefix}${service}\n${message}\n${m.contactLinePrefix}${contact}\n${m.waSignature}`;
 }
