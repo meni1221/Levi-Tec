@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- יש לעדכן את הדומיין הזה כאשר הדומיין הסופי של האתר ייוודע -->
+<!-- Update these URLs when a custom domain is connected -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://levi-tec.co.il/</loc></url>
-  <url><loc>https://levi-tec.co.il/services/</loc></url>
-  <url><loc>https://levi-tec.co.il/projects/</loc></url>
-  <url><loc>https://levi-tec.co.il/about/</loc></url>
-  <url><loc>https://levi-tec.co.il/process/</loc></url>
-  <url><loc>https://levi-tec.co.il/contact/</loc></url>
-  <url><loc>https://levi-tec.co.il/accessibility/</loc></url>
-  <url><loc>https://levi-tec.co.il/privacy/</loc></url>
+  <url><loc>https://levi-tec.menilevi0533011599.workers.dev/</loc></url>
+  <url><loc>https://levi-tec.menilevi0533011599.workers.dev/services/</loc></url>
+  <url><loc>https://levi-tec.menilevi0533011599.workers.dev/projects/</loc></url>
+  <url><loc>https://levi-tec.menilevi0533011599.workers.dev/about/</loc></url>
+  <url><loc>https://levi-tec.menilevi0533011599.workers.dev/process/</loc></url>
+  <url><loc>https://levi-tec.menilevi0533011599.workers.dev/contact/</loc></url>
+  <url><loc>https://levi-tec.menilevi0533011599.workers.dev/accessibility/</loc></url>
+  <url><loc>https://levi-tec.menilevi0533011599.workers.dev/privacy/</loc></url>
 </urlset>
