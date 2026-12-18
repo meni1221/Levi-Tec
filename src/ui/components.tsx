@@ -39,7 +39,7 @@ export function SectionHead({ eyebrow, title, lead }: { eyebrow: string; title: 
   return (
     <>
       <p className="eyebrow">{eyebrow}</p>
-      <h2>{title}</h2>
+      <h1>{title}</h1>
       {lead ? <p className="lead">{lead}</p> : null}
     </>
   );
