@@ -1,4 +1,10 @@
-# Levi-Tec — אתר עסקי (Vite + React + TypeScript)
+# Levi-Tec — Business Website (Vite + React + TypeScript)
+
+A Hebrew RTL business website built with React and TypeScript: clean URLs,
+content-driven architecture, and accessibility built in. Live at
+https://levi-tec.menilevi0533011599.workers.dev
+
+---
 
 אתר סטטי בעברית (RTL), בלי Next.js — קבצי HTML פשוטים + React קל.
 
