@@ -60,7 +60,7 @@ Tabler Icons דרך CDN רשמי (`@tabler/icons-webfont`), בשימוש: whatsa
 
 ## פרויקטים מוצגים באתר
 
-- **שלנו (shlanu)** — אפליקציית ניהול חיי משפחה בעברית: משימות משותפות, יומן עם סנכרון Google Calendar, מעקב תינוק, תקציב, רשימת קניות, הרשאות משפחה וסיכום בוקר. אתר חי: https://shlanu.menilevi0533011599.workers.dev · מאגר: https://github.com/meni1221/shlanu
+- **שלנו (shlanu)** — אפליקציית ניהול חיי משפחה בעברית: משימות משותפות, יומן עם סנכרון Google Calendar, מעקב תינוק, תקציב, רשימת קניות, הרשאות משפחה וסיכום בוקר. אתר חי: https://shlanu.com/app · מאגר: https://github.com/meni1221/shlanu
 - אתר תדמית למשרד עו״ד לדיני מס: https://sle-law-site.menilevi0533011599.workers.dev/
 
 ## פתוח
